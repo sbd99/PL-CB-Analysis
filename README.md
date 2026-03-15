@@ -1,14 +1,14 @@
 # Premier League Central Defender Analysis (2023/24)
 
-A data science project analysing the defensive profiles of Premier League central defenders using possession-adjusted metrics, z-score standardisation, Gaussian Mixture Model (GMM) clustering, and radar chart visualisations.
+A data science project analysing the defensive profiles of Premier League central defenders using possession-adjusted metrics, z-score standardisation, Gaussian Mixture Model (GMM) clustering and radar chart visualisations.
 
 ---
 
 ## Overview
 
-Raw defensive statistics are heavily biased by a team's playing style — defenders on low-possession sides face far more defensive situations than those at dominant teams. This project addresses that problem by applying **Possession-Adjusted Defensive Actions (PADA)** to level the playing field, then uses unsupervised machine learning to uncover the natural archetypes that exist among Premier League centre-backs.
+Raw defensive statistics are heavily biased by a team's playing style. Defenders on low-possession sides face far more defensive situations than those at dominant teams. This project addresses that problem by applying "Possession-Adjusted Defensive Actions (PADA)" to level the playing field, then uses unsupervised machine learning to uncover the natural archetypes that exist among Premier League centre-backs.
 
-The project culminates in a case study of the three Premier League Team of the Season central defenders — **William Saliba, Gabriel Magalhães, and Virgil van Dijk** — benchmarked against the rest of the league.
+The project culminates in a case study of the three Premier League Team of the Season central defenders. William Saliba, Gabriel Magalhães and Virgil van Dijk are compared against other central defenders the league.
 
 ---
 
